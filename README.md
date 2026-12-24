@@ -2,7 +2,6 @@
 
 A Windows Forms app (C#, .NET 8) with a main menu and five modules. Every button calls a real operating-system feature.
 
-
 | Module | Buttons | Concept |
 |---|---|---|
 | Process Management | List, Start, Stop, Pause, Resume | Processes, Windows API calls |
